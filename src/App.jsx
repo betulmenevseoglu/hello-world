@@ -36,13 +36,13 @@ export default function App() {
 
   return (
     <div className="container">
-      <h1 className="title">Hello World</h1>
+      <h1 className="title">Betul Koycu</h1>
       <p className="subtitle">Butona bas ve kutla!</p>
       <button
         className={`confetti-btn ${clicked ? 'clicked' : ''}`}
         onClick={handleClick}
       >
-        🎉 Hello World!
+        🎉 Confetti!
       </button>
     </div>
   )
